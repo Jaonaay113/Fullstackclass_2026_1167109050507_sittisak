@@ -15,3 +15,20 @@
     @media(max-width:800px){.wrap{width:min(100% - 36px,600px)}.nav-inner{height:66px}.nav-links{display:none}.hero{grid-template-columns:1fr;gap:15px;padding:65px 0 60px;min-height:auto}.hero-copy{text-align:center}.hero .eyebrow{justify-content:center}.intro{margin:auto}.hero-actions{justify-content:center}.visual{height:390px}.portrait{transform:scale(.88) rotate(3deg)}.orbit{transform:scale(.82)}.orbit.two{transform:scale(.82) rotate(-27deg)}.float-a{left:5%}.float-b{right:2%}.section-head{display:block}.section-head p{margin-top:15px}.about-grid{grid-template-columns:1fr;gap:42px}.about-card{max-width:330px;margin:auto}.project-grid{grid-template-columns:1fr}.skill-layout{grid-template-columns:1fr;gap:40px}.contact-inner{display:block}.contact .btn{margin-top:25px}.footer .wrap{gap:12px;flex-wrap:wrap}}
     @media(max-width:430px){h1{font-size:54px}.hero-actions{flex-direction:column}.btn{justify-content:center}.visual{height:345px;transform:scale(.9);margin:-10px}.section-head h2{font-size:38px}.toolbox{grid-template-columns:repeat(2,1fr)}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Contact form */
+.contact-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start;position:relative}
+.contact-copy h2{font-size:clamp(40px,6vw,64px);line-height:1.1;letter-spacing:-.06em;margin:14px 0}
+.contact-copy p{color:#c2b9ce;line-height:1.8;max-width:370px}
+.contact-form{background:#fff;border:1px solid #ffffff24;border-radius:22px;padding:26px;color:var(--ink);box-shadow:0 20px 55px #17102138}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-field{display:flex;flex-direction:column;gap:7px;margin-bottom:15px}
+.form-field label{font-size:12px;font-weight:500;color:#544a63}
+.form-field label span{color:#8c68e8}
+.form-field input,.form-field textarea{width:100%;border:1px solid #e9e3f1;border-radius:10px;background:#fcfbff;padding:12px 13px;color:var(--ink);font:13px "IBM Plex Sans Thai",sans-serif;outline:none;transition:border-color .2s,box-shadow .2s;resize:vertical}
+.form-field input:focus,.form-field textarea:focus{border-color:#9b80e5;box-shadow:0 0 0 3px #7453d61c}
+.form-field input::placeholder,.form-field textarea::placeholder{color:#aaa2b4}
+.contact-form .form-submit{border:0;background:var(--purple);color:white;cursor:pointer}
+.form-hint{font-size:11px;color:#91889d;margin:10px 0 0}
+@media(max-width:800px){.contact-layout{grid-template-columns:1fr;gap:30px}.contact-copy h2{font-size:48px}}
+@media(max-width:520px){.contact-form{padding:20px}.form-row{grid-template-columns:1fr;gap:0}}
